@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T15:28:37.534Z",
+ "generated_at": "2026-11-30T21:11:23.788Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -1021,25 +1021,6 @@
    }
   },
   {
-   "id": "anthropic/claude-sonnet-4.5:batch",
-   "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-   "created": 1759161676,
-   "context_length": 1000000,
-   "input_modalities": [
-    "text",
-    "image",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 1.5,
-    "output": 7.5,
-    "cache_read": 0.15,
-    "cache_write": 1.875
-   }
-  },
-  {
    "id": "anthropic/claude-sonnet-4.6",
    "name": "Anthropic: Claude Sonnet 4.6",
    "created": 1771342990,
@@ -1527,9 +1508,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.821372,
-    "output": 1.5546,
-    "cache_read": 0.2
+    "input": 0.666,
+    "output": 1.5569,
+    "cache_read": 0.21
    }
   },
   {
@@ -2502,9 +2483,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 0.3,
-    "cache_read": 0.05
+    "input": 0.0765,
+    "output": 0.255,
+    "cache_read": 0.0425
    }
   },
   {
@@ -2670,6 +2651,23 @@
     "input": 0.075,
     "output": 0.225,
     "cache_read": 0.015
+   }
+  },
+  {
+   "id": "inclusionai/ling-3.2-air",
+   "name": "inclusionAI: Ling 3.2 Air",
+   "created": 1795589560,
+   "context_length": 262144,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "supports_tools": true,
+   "supports_structured": false,
+   "pricing": {
+    "input": 0.5,
+    "output": 1,
+    "cache_read": 0.05
    }
   },
   {
@@ -3620,38 +3618,6 @@
     "input": 0.1,
     "output": 0.3,
     "cache_read": 0.01
-   }
-  },
-  {
-   "id": "moondream/moondream3-preview",
-   "name": "Moondream: Moondream 3 Preview",
-   "created": 1792102385,
-   "context_length": 32000,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": false,
-   "supports_structured": false,
-   "pricing": {
-    "input": 0.3,
-    "output": 2.5
-   }
-  },
-  {
-   "id": "moondream/moondream3.1-9b-a2b",
-   "name": "Moondream: Moondream 3.1",
-   "created": 1792102373,
-   "context_length": 32000,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": false,
-   "supports_structured": false,
-   "pricing": {
-    "input": 0.3,
-    "output": 2.5
    }
   },
   {
@@ -6466,9 +6432,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.085,
-    "output": 0.125,
-    "cache_read": 0.076
+    "input": 0.075,
+    "output": 0.11,
+    "cache_read": 0.067
    }
   },
   {
@@ -7105,10 +7071,28 @@
    }
   },
   {
+   "id": "stepfun/step-5",
+   "name": "StepFun: Step 5",
+   "created": 1796019325,
+   "context_length": 1000000,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 1,
+    "output": 2.7,
+    "cache_read": 0.1
+   }
+  },
+  {
    "id": "stepfun/step-5-preview",
    "name": "StepFun: Step 5 Preview",
    "created": 1791462849,
-   "context_length": 1000000,
+   "context_length": 262144,
    "input_modalities": [
     "text",
     "image",
@@ -7178,9 +7162,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.132,
-    "output": 0.528,
-    "cache_read": 0.033
+    "input": 0.0825,
+    "output": 0.33,
+    "cache_read": 0.020625
    }
   },
   {
@@ -7212,9 +7196,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.035,
-    "output": 0.1405,
-    "cache_read": 0.0015
+    "input": 0.07,
+    "output": 0.281,
+    "cache_read": 0.003
    }
   },
   {
@@ -7228,9 +7212,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.834,
-    "output": 2.501,
-    "cache_read": 0.042
+    "input": 0.7506,
+    "output": 2.2509,
+    "cache_read": 0.0378
    }
   },
   {
@@ -7891,7 +7875,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.007,
-    "output": 6.8,
+    "output": 6.3,
     "cache_read": 0.006
    }
   },
