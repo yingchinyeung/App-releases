@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T22:40:58.083Z",
+ "generated_at": "2026-11-30T15:28:37.534Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -186,6 +186,24 @@
     "input": 0.1453,
     "output": 12.2894,
     "cache_read": 0.14
+   }
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest",
+   "name": "MoonshotAI: Kimi Pro Latest",
+   "created": 1796047803,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.2403,
+    "output": 8.1523,
+    "cache_read": 0.2
    }
   },
   {
@@ -1509,8 +1527,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.89,
-    "output": 1.5069,
+    "input": 0.821372,
+    "output": 1.5546,
     "cache_read": 0.2
    }
   },
@@ -2484,9 +2502,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0675,
-    "output": 0.225,
-    "cache_read": 0.0375
+    "input": 0.09,
+    "output": 0.3,
+    "cache_read": 0.05
    }
   },
   {
@@ -2636,22 +2654,6 @@
     "input": 0.06,
     "output": 0.18,
     "cache_read": 0.012
-   }
-  },
-  {
-   "id": "inclusionai/ling-3.0-tiny",
-   "name": "inclusionAI: Ling 3.0 Tiny",
-   "created": 1786034890,
-   "context_length": 262144,
-   "input_modalities": [
-    "text"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.015,
-    "output": 0.045,
-    "cache_read": 0.003
    }
   },
   {
@@ -3712,9 +3714,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.6,
-    "output": 3,
-    "cache_read": 0.12
+    "input": 0.63,
+    "output": 3.5,
+    "cache_read": 0.15
    }
   },
   {
@@ -3866,57 +3868,6 @@
    }
   },
   {
-   "id": "nex-agi/nex-n2.5-mini",
-   "name": "Nex AGI: Nex-N2.5-Mini",
-   "created": 1788890061,
-   "context_length": 262144,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": false,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.025,
-    "output": 0.1,
-    "cache_read": 0.0025
-   }
-  },
-  {
-   "id": "nex-agi/nex-n2.5-pro",
-   "name": "Nex AGI: Nex-N2.5-Pro",
-   "created": 1788890050,
-   "context_length": 262144,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.075,
-    "output": 0.25,
-    "cache_read": 0.015
-   }
-  },
-  {
-   "id": "nex-agi/nex-n2.6",
-   "name": "Nex AGI: Nex-N2.6",
-   "created": 1794282379,
-   "context_length": 262144,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.12,
-    "output": 0.4,
-    "cache_read": 0.024
-   }
-  },
-  {
    "id": "nousresearch/hermes-4-405b",
    "name": "Nous: Hermes 4 405B",
    "created": 1756235463,
@@ -4010,22 +3961,6 @@
    "pricing": {
     "input": 0,
     "output": 0
-   }
-  },
-  {
-   "id": "nvidia/nemotron-3.5-content-safety",
-   "name": "NVIDIA: Nemotron 3.5 Content Safety",
-   "created": 1780581864,
-   "context_length": 131072,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": false,
-   "supports_structured": false,
-   "pricing": {
-    "input": 0.2,
-    "output": 0.2
    }
   },
   {
@@ -6531,9 +6466,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.078,
-    "output": 0.114,
-    "cache_read": 0.07
+    "input": 0.085,
+    "output": 0.125,
+    "cache_read": 0.076
    }
   },
   {
@@ -7243,9 +7178,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0825,
-    "output": 0.33,
-    "cache_read": 0.020625
+    "input": 0.132,
+    "output": 0.528,
+    "cache_read": 0.033
    }
   },
   {
@@ -7293,9 +7228,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.7506,
-    "output": 2.2509,
-    "cache_read": 0.0378
+    "input": 0.834,
+    "output": 2.501,
+    "cache_read": 0.042
    }
   },
   {
@@ -7876,9 +7811,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.6,
-    "output": 2.2,
-    "cache_read": 0.11
+    "input": 0.4,
+    "output": 1.75,
+    "cache_read": 0.08
    }
   },
   {
@@ -7961,22 +7896,6 @@
    }
   },
   {
-   "id": "z-ai/glm-5.2:batch",
-   "name": "Z.ai: GLM 5.2 (batch)",
-   "created": 1781631930,
-   "context_length": 1048576,
-   "input_modalities": [
-    "text"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.322,
-    "output": 0.989,
-    "cache_read": 0.109
-   }
-  },
-  {
    "id": "z-ai/glm-5.3",
    "name": "Z.ai: GLM 5.3",
    "created": 1787086655,
@@ -8005,8 +7924,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 0.5,
+    "input": 0.0356,
+    "output": 0.0815,
     "cache_read": 0.03
    }
   },
