@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T06:53:51.295Z",
+ "generated_at": "2026-12-02T07:59:41.855Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -108,7 +108,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.0999,
-    "output": 5,
+    "output": 4.4,
     "cache_read": 0.0999
    }
   },
@@ -143,10 +143,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.1,
-    "cache_write": 0.1875
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "cache_write": 0.375
    }
   },
   {
@@ -227,10 +227,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.1,
-    "cache_write": 0.1875
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "cache_write": 0.375
    }
   },
   {
@@ -405,14 +405,16 @@
    "created": 1787151053,
    "context_length": 1048576,
    "input_modalities": [
-    "text"
+    "text",
+    "image",
+    "video"
    ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0698,
-    "output": 1.32,
-    "cache_read": 0.0703
+    "input": 0.4,
+    "output": 2.464,
+    "cache_read": 0.0744
    }
   },
   {
@@ -508,6 +510,22 @@
    "pricing": {
     "input": 0.8,
     "output": 1.6
+   }
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "created": 1796147413,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 1,
+    "output": 3,
+    "cache_read": 0.03
    }
   },
   {
@@ -1506,9 +1524,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 0.18,
-    "cache_read": 0.018
+    "input": 0.12,
+    "output": 0.17,
+    "cache_read": 0.024
    }
   },
   {
@@ -1696,27 +1714,6 @@
    }
   },
   {
-   "id": "google/gemini-2.5-flash",
-   "name": "Google: Gemini 2.5 Flash",
-   "created": 1750172488,
-   "context_length": 1048576,
-   "input_modalities": [
-    "file",
-    "image",
-    "text",
-    "audio",
-    "video"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.3,
-    "output": 2.5,
-    "cache_read": 0.03,
-    "cache_write": 0.083333
-   }
-  },
-  {
    "id": "google/gemini-2.5-flash-image",
    "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
    "created": 1759870431,
@@ -1753,27 +1750,6 @@
     "output": 0.4,
     "cache_read": 0.01,
     "cache_write": 0.083333
-   }
-  },
-  {
-   "id": "google/gemini-2.5-pro",
-   "name": "Google: Gemini 2.5 Pro",
-   "created": 1750169544,
-   "context_length": 1048576,
-   "input_modalities": [
-    "text",
-    "image",
-    "file",
-    "audio",
-    "video"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 1.25,
-    "output": 10,
-    "cache_read": 0.125,
-    "cache_write": 0.375
    }
   },
   {
@@ -2266,10 +2242,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.1,
-    "cache_write": 0.1875
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "cache_write": 0.375
    }
   },
   {
@@ -2287,10 +2263,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 1,
-    "output": 5,
-    "cache_read": 0.05,
-    "cache_write": 0.1875
+    "input": 2,
+    "output": 10,
+    "cache_read": 0.1,
+    "cache_write": 0.375
    }
   },
   {
@@ -2308,10 +2284,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.1,
-    "cache_write": 0.1875
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "cache_write": 0.375
    }
   },
   {
@@ -2329,10 +2305,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 1,
-    "output": 5,
-    "cache_read": 0.05,
-    "cache_write": 0.1875
+    "input": 2,
+    "output": 10,
+    "cache_read": 0.1,
+    "cache_write": 0.375
    }
   },
   {
@@ -2734,23 +2710,6 @@
    }
   },
   {
-   "id": "inclusionai/ling-3.2-flash",
-   "name": "inclusionAI: Ling 3.2 Flash",
-   "created": 1794591958,
-   "context_length": 1048576,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.3,
-    "output": 0.9,
-    "cache_read": 0.06
-   }
-  },
-  {
    "id": "inclusionai/lingsante-3.1-air-vl",
    "name": "inclusionAI: LingSante 3.1 Air VL",
    "created": 1795705284,
@@ -3022,9 +2981,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.3,
-    "output": 1.2,
-    "cache_read": 0.04
+    "input": 0.25,
+    "output": 1.1,
+    "cache_read": 0.03
    }
   },
   {
@@ -4003,9 +3962,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.07,
-    "output": 0.2,
-    "cache_read": 0.04
+    "input": 0.05,
+    "output": 0.16,
+    "cache_read": 0.01
    }
   },
   {
@@ -4404,24 +4363,6 @@
     "input": 10,
     "output": 10,
     "cache_read": 1.25
-   }
-  },
-  {
-   "id": "openai/gpt-5-image-mini",
-   "name": "OpenAI: GPT-5 Image Mini",
-   "created": 1760624583,
-   "context_length": 400000,
-   "input_modalities": [
-    "file",
-    "image",
-    "text"
-   ],
-   "supports_tools": false,
-   "supports_structured": true,
-   "pricing": {
-    "input": 2.5,
-    "output": 2,
-    "cache_read": 0.25
    }
   },
   {
@@ -5075,10 +5016,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 4,
-    "output": 20,
-    "cache_read": 0.4,
-    "cache_write": 5
+    "input": 5,
+    "output": 30,
+    "cache_read": 0.5,
+    "cache_write": 6.25
    }
   },
   {
@@ -5094,10 +5035,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 4,
-    "output": 20,
-    "cache_read": 0.4,
-    "cache_write": 5
+    "input": 5,
+    "output": 30,
+    "cache_read": 0.5,
+    "cache_write": 6.25
    }
   },
   {
@@ -5113,10 +5054,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.2,
-    "cache_write": 2.5
+    "input": 2.5,
+    "output": 15,
+    "cache_read": 0.25,
+    "cache_write": 3.125
    }
   },
   {
@@ -5132,10 +5073,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 2,
-    "output": 10,
-    "cache_read": 0.2,
-    "cache_write": 2.5
+    "input": 2.5,
+    "output": 15,
+    "cache_read": 0.25,
+    "cache_write": 3.125
    }
   },
   {
@@ -5805,9 +5746,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.05,
-    "output": 0.25,
-    "cache_read": 0.05
+    "input": 0.03,
+    "output": 0.187,
+    "cache_read": 0.03
    }
   },
   {
@@ -5891,23 +5832,6 @@
    }
   },
   {
-   "id": "openai/o3-mini:batch",
-   "name": "OpenAI: o3 Mini (batch)",
-   "created": 1738351721,
-   "context_length": 200000,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.55,
-    "output": 2.2,
-    "cache_read": 0.275
-   }
-  },
-  {
    "id": "openai/o3-pro",
    "name": "OpenAI: o3 Pro",
    "created": 1749598352,
@@ -5975,22 +5899,6 @@
     "input": 0.07,
     "output": 0.5,
     "cache_read": 0.03
-   }
-  },
-  {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "created": 1793207893,
-   "context_length": 1048576,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0,
-    "output": 0
    }
   },
   {
@@ -6495,9 +6403,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.085,
-    "output": 0.125,
-    "cache_read": 0.0765
+    "input": 0.083,
+    "output": 0.122,
+    "cache_read": 0.075
    }
   },
   {
@@ -6565,8 +6473,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.32,
-    "output": 3.2
+    "input": 0.25,
+    "output": 2,
+    "cache_read": 0.025
    }
   },
   {
@@ -7067,21 +6976,6 @@
    }
   },
   {
-   "id": "sao10k/l3.1-euryale-70b",
-   "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-   "created": 1724803200,
-   "context_length": 131072,
-   "input_modalities": [
-    "text"
-   ],
-   "supports_tools": false,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.85,
-    "output": 0.85
-   }
-  },
-  {
    "id": "scaledown/extract",
    "name": "ScaleDown: Extract",
    "created": 1791893351,
@@ -7112,6 +7006,21 @@
    "supports_structured": false,
    "pricing": {
     "input": 0.04,
+    "output": 0
+   }
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall (free)",
+   "created": 1796133865,
+   "context_length": 1000000,
+   "input_modalities": [
+    "text"
+   ],
+   "supports_tools": true,
+   "supports_structured": false,
+   "pricing": {
+    "input": 0,
     "output": 0
    }
   },
@@ -7449,7 +7358,7 @@
   },
   {
    "id": "upstage/solar-mini-4-5",
-   "name": "Upstage: Solar Mini 4.5 (Preview)",
+   "name": "Upstage: Solar Mini 4.5",
    "created": 1795562304,
    "context_length": 524288,
    "input_modalities": [
@@ -7971,8 +7880,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0356,
-    "output": 0.0815,
+    "input": 0.15,
+    "output": 0.5,
     "cache_read": 0.03
    }
   },
@@ -8060,6 +7969,24 @@
     "input": 0.28,
     "output": 1.249,
     "cache_read": 0.061
+   }
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "Z.ai: GLM 5.4",
+   "created": 1796186836,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 1.4,
+    "output": 4.4,
+    "cache_read": 0.26
    }
   },
   {
