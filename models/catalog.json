@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-04T08:56:32.128Z",
+ "generated_at": "2026-12-04T19:04:26.827Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -124,9 +124,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.2943,
+    "input": 0.1307,
     "output": 4.4,
-    "cache_read": 0.29
+    "cache_read": 0.13
    }
   },
   {
@@ -140,7 +140,7 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0456,
+    "input": 0.0458,
     "output": 0.27,
     "cache_read": 0.035
    }
@@ -1640,9 +1640,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.89,
-    "output": 1.5069,
-    "cache_read": 0.2
+    "input": 0.73698,
+    "output": 1.5005,
+    "cache_read": 0.21
    }
   },
   {
@@ -1656,9 +1656,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.2943,
+    "input": 0.1307,
     "output": 4.4,
-    "cache_read": 0.29
+    "cache_read": 0.13
    }
   },
   {
@@ -1673,7 +1673,7 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0505,
+    "input": 0.0503,
     "output": 0.48,
     "cache_read": 0.018
    }
@@ -2590,9 +2590,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 0.3,
-    "cache_read": 0.05
+    "input": 0.0675,
+    "output": 0.225,
+    "cache_read": 0.0375
    }
   },
   {
@@ -3300,9 +3300,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 0.6,
-    "cache_read": 0.015
+    "input": 0.075,
+    "output": 0.3,
+    "cache_read": 0.0075
    }
   },
   {
@@ -3792,7 +3792,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.192,
-    "output": 16,
+    "output": 15.9,
     "cache_read": 0.182
    }
   },
@@ -6438,9 +6438,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.085,
-    "output": 0.125,
-    "cache_read": 0.0765
+    "input": 0.083,
+    "output": 0.122,
+    "cache_read": 0.075
    }
   },
   {
@@ -6777,6 +6777,24 @@
     "input": 0.15,
     "output": 0.47,
     "cache_read": 0.016
+   }
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen: Qwen4 35B A3B",
+   "created": 1796350868,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.06,
+    "output": 0.36,
+    "cache_read": 0.003
    }
   },
   {
@@ -7151,9 +7169,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.132,
-    "output": 0.528,
-    "cache_read": 0.033
+    "input": 0.0825,
+    "output": 0.33,
+    "cache_read": 0.020625
    }
   },
   {
@@ -7201,9 +7219,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.834,
-    "output": 2.501,
-    "cache_read": 0.042
+    "input": 0.7506,
+    "output": 2.2509,
+    "cache_read": 0.0378
    }
   },
   {
@@ -7339,6 +7357,22 @@
     "input": 0.36,
     "output": 0.96,
     "cache_read": 0.08
+   }
+  },
+  {
+   "id": "tngtech/deepseek-r1t2-chimera",
+   "name": "TNG: DeepSeek R1T2 Chimera",
+   "created": 1751986985,
+   "context_length": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "supports_tools": false,
+   "supports_structured": true,
+   "pricing": {
+    "input": 1,
+    "output": 2.625,
+    "cache_read": 0.02
    }
   },
   {
