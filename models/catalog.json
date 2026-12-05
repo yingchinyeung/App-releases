@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T16:23:44.720Z",
+ "generated_at": "2026-12-05T22:42:11.367Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -3382,23 +3382,6 @@
    }
   },
   {
-   "id": "mistralai/devstral-2512",
-   "name": "Mistral: Devstral 2 2512",
-   "created": 1765285419,
-   "context_length": 262144,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.4,
-    "output": 2,
-    "cache_read": 0.04
-   }
-  },
-  {
    "id": "mistralai/ministral-14b-2512",
    "name": "Mistral: Ministral 3 14B 2512",
    "created": 1764681735,
@@ -3464,40 +3447,6 @@
     "input": 0.075,
     "output": 0.075,
     "cache_read": 0.0075
-   }
-  },
-  {
-   "id": "mistralai/mistral-large",
-   "name": "Mistral Large",
-   "created": 1708905600,
-   "context_length": 128000,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 2,
-    "output": 6,
-    "cache_read": 0.2
-   }
-  },
-  {
-   "id": "mistralai/mistral-large-2407",
-   "name": "Mistral Large 2407",
-   "created": 1731978415,
-   "context_length": 131072,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 2,
-    "output": 6,
-    "cache_read": 0.2
    }
   },
   {
@@ -3603,23 +3552,6 @@
    }
   },
   {
-   "id": "mistralai/mistral-saba",
-   "name": "Mistral: Saba",
-   "created": 1739803239,
-   "context_length": 32768,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.2,
-    "output": 0.6,
-    "cache_read": 0.02
-   }
-  },
-  {
    "id": "mistralai/mistral-small-24b-instruct-2501",
    "name": "Mistral: Mistral Small 3",
    "created": 1738255409,
@@ -3698,23 +3630,6 @@
    "pricing": {
     "input": 0.075,
     "output": 0.2
-   }
-  },
-  {
-   "id": "mistralai/mixtral-8x22b-instruct",
-   "name": "Mistral: Mixtral 8x22B Instruct",
-   "created": 1713312000,
-   "context_length": 65536,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 2,
-    "output": 6,
-    "cache_read": 0.2
    }
   },
   {
@@ -3852,7 +3767,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.253,
-    "output": 8.8,
+    "output": 8.1,
     "cache_read": 0.18
    }
   },
@@ -4110,51 +4025,6 @@
    "pricing": {
     "input": 0,
     "output": 0
-   }
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-0613",
-   "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-   "created": 1706140800,
-   "context_length": 4095,
-   "input_modalities": [
-    "text"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 1,
-    "output": 2
-   }
-  },
-  {
-   "id": "openai/gpt-3.5-turbo-16k",
-   "name": "OpenAI: GPT-3.5 Turbo 16k",
-   "created": 1693180800,
-   "context_length": 16385,
-   "input_modalities": [
-    "text"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 3,
-    "output": 4
-   }
-  },
-  {
-   "id": "openai/gpt-4",
-   "name": "OpenAI: GPT-4",
-   "created": 1685232000,
-   "context_length": 8191,
-   "input_modalities": [
-    "text"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 30,
-    "output": 60
    }
   },
   {
@@ -6567,9 +6437,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.102,
-    "output": 0.765,
-    "cache_read": 0.092
+    "input": 0.107,
+    "output": 0.805,
+    "cache_read": 0.097
    }
   },
   {
