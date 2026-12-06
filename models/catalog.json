@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T22:42:11.367Z",
+ "generated_at": "2026-12-06T13:31:20.266Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -1508,8 +1508,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.2574,
-    "output": 1.0287
+    "input": 0.32,
+    "output": 0.89
    }
   },
   {
@@ -1632,9 +1632,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0458,
-    "output": 0.27,
-    "cache_read": 0.035
+    "input": 0.06,
+    "output": 0.18,
+    "cache_read": 0.015
    }
   },
   {
@@ -3324,9 +3324,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.075,
-    "output": 0.3,
-    "cache_read": 0.0075
+    "input": 0.15,
+    "output": 0.6,
+    "cache_read": 0.015
    }
   },
   {
@@ -6437,9 +6437,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.107,
-    "output": 0.805,
-    "cache_read": 0.097
+    "input": 0.12,
+    "output": 0.9,
+    "cache_read": 0.108
    }
   },
   {
@@ -7099,9 +7099,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0825,
-    "output": 0.33,
-    "cache_read": 0.020625
+    "input": 0.132,
+    "output": 0.528,
+    "cache_read": 0.033
    }
   },
   {
@@ -7149,9 +7149,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.7506,
-    "output": 2.2509,
-    "cache_read": 0.0378
+    "input": 0.834,
+    "output": 2.501,
+    "cache_read": 0.042
    }
   },
   {
