@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T22:47:09.323Z",
+ "generated_at": "2026-12-07T15:23:28.756Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -124,9 +124,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.1307,
+    "input": 0.1948,
     "output": 4.4,
-    "cache_read": 0.13
+    "cache_read": 0.19
    }
   },
   {
@@ -1307,8 +1307,8 @@
    }
   },
   {
-   "id": "baidu/ernie-5.5-flash-preview:free",
-   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+   "id": "baidu/ernie-5.5-flash-preview",
+   "name": "Baidu: ERNIE-5.5-Flash-Preview",
    "created": 1794333533,
    "context_length": 1024000,
    "input_modalities": [
@@ -1317,8 +1317,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0,
-    "output": 0
+    "input": 0.28,
+    "output": 1.13,
+    "cache_read": 0.028
    }
   },
   {
@@ -1508,8 +1509,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.2574,
-    "output": 1.0287
+    "input": 0.32,
+    "output": 0.89
    }
   },
   {
@@ -1681,8 +1682,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.89,
-    "output": 1.5069,
+    "input": 0.82824,
+    "output": 1.5428,
     "cache_read": 0.2
    }
   },
@@ -1697,9 +1698,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.1307,
+    "input": 0.1948,
     "output": 4.4,
-    "cache_read": 0.13
+    "cache_read": 0.19
    }
   },
   {
@@ -2598,8 +2599,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.08,
-    "output": 0.45,
-    "cache_read": 0.04
+    "output": 0.16
    }
   },
   {
@@ -2631,9 +2631,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0675,
-    "output": 0.225,
-    "cache_read": 0.0375
+    "input": 0.09,
+    "output": 0.27,
+    "cache_read": 0.045
    }
   },
   {
@@ -2829,9 +2829,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.06,
-    "output": 0.18,
-    "cache_read": 0.012
+    "input": 0.12,
+    "output": 0.36,
+    "cache_read": 0.024
    }
   },
   {
@@ -6349,9 +6349,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.085,
-    "output": 0.125,
-    "cache_read": 0.0765
+    "input": 0.083,
+    "output": 0.122,
+    "cache_read": 0.075
    }
   },
   {
@@ -6420,7 +6420,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.25,
-    "output": 2,
+    "output": 2.43,
     "cache_read": 0.025
    }
   },
@@ -6437,9 +6437,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.12,
-    "output": 0.9,
-    "cache_read": 0.108
+    "input": 0.111,
+    "output": 0.835,
+    "cache_read": 0.1
    }
   },
   {
@@ -7099,9 +7099,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0825,
-    "output": 0.33,
-    "cache_read": 0.020625
+    "input": 0.132,
+    "output": 0.528,
+    "cache_read": 0.033
    }
   },
   {
@@ -7149,9 +7149,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.7506,
-    "output": 2.2509,
-    "cache_read": 0.0378
+    "input": 0.834,
+    "output": 2.501,
+    "cache_read": 0.042
    }
   },
   {
@@ -7563,9 +7563,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.25,
-    "output": 0.5,
-    "cache_read": 0.025
+    "input": 0.5,
+    "output": 1,
+    "cache_read": 0.05
    }
   },
   {
