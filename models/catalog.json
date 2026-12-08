@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-07T15:23:28.756Z",
+ "generated_at": "2026-12-08T05:02:00.301Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -124,9 +124,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.1948,
+    "input": 0.3,
     "output": 4.4,
-    "cache_read": 0.19
+    "cache_read": 0.3
    }
   },
   {
@@ -426,8 +426,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0356,
-    "output": 0.0815,
+    "input": 0.0399,
+    "output": 0.0784,
     "cache_read": 0.03
    }
   },
@@ -625,23 +625,6 @@
    "pricing": {
     "input": 0.035,
     "output": 0.14
-   }
-  },
-  {
-   "id": "amazon/nova-premier-v1",
-   "name": "Amazon: Nova Premier 1.0",
-   "created": 1761950332,
-   "context_length": 1000000,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "supports_tools": true,
-   "supports_structured": false,
-   "pricing": {
-    "input": 2.5,
-    "output": 12.5,
-    "cache_read": 0.625
    }
   },
   {
@@ -1682,8 +1665,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.82824,
-    "output": 1.5428,
+    "input": 0.89,
+    "output": 1.5069,
     "cache_read": 0.2
    }
   },
@@ -1698,9 +1681,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.1948,
+    "input": 0.3,
     "output": 4.4,
-    "cache_read": 0.19
+    "cache_read": 0.3
    }
   },
   {
@@ -2025,6 +2008,23 @@
    "pricing": {
     "input": 0.25,
     "output": 1.5
+   }
+  },
+  {
+   "id": "google/gemini-3.1-flash-lite-image:batch",
+   "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+   "created": 1782837225,
+   "context_length": 65536,
+   "input_modalities": [
+    "image",
+    "text"
+   ],
+   "supports_tools": false,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.125,
+    "output": 0.75,
+    "cache_read": 0.0125
    }
   },
   {
@@ -2614,8 +2614,9 @@
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
-    "input": 0.05,
-    "output": 0.1
+    "input": 0.04,
+    "output": 0.05,
+    "cache_read": 0.02
    }
   },
   {
@@ -2631,9 +2632,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 0.27,
-    "cache_read": 0.045
+    "input": 0.04455,
+    "output": 0.16335,
+    "cache_read": 0.0125
    }
   },
   {
@@ -2651,6 +2652,24 @@
    "pricing": {
     "input": 0,
     "output": 0
+   }
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:tee",
+   "name": "Google: Gemma 4 26B A4B  (TEE)",
+   "created": 1775227989,
+   "context_length": 262144,
+   "input_modalities": [
+    "image",
+    "text",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.045,
+    "output": 0.165,
+    "cache_read": 0.0045
    }
   },
   {
@@ -2815,6 +2834,23 @@
     "input": 0.5,
     "output": 1,
     "cache_read": 0.05
+   }
+  },
+  {
+   "id": "inclusionai/ling-3.2-flash",
+   "name": "inclusionAI: Ling 3.2 Flash",
+   "created": 1794591958,
+   "context_length": 262144,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.3,
+    "output": 0.9,
+    "cache_read": 0.06
    }
   },
   {
@@ -3057,7 +3093,8 @@
    "pricing": {
     "input": 0.1,
     "output": 0.5,
-    "cache_read": 0.004
+    "cache_read": 0.004,
+    "cache_write": 0.125
    }
   },
   {
@@ -3324,9 +3361,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.075,
-    "output": 0.3,
-    "cache_read": 0.0075
+    "input": 0.15,
+    "output": 0.6,
+    "cache_read": 0.015
    }
   },
   {
@@ -3620,7 +3657,7 @@
    "id": "mistralai/mistral-small-3.2-24b-instruct",
    "name": "Mistral: Mistral Small 3.2 24B",
    "created": 1750443016,
-   "context_length": 256000,
+   "context_length": 131072,
    "input_modalities": [
     "image",
     "text"
@@ -3941,8 +3978,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.5,
-    "output": 2.15,
+    "input": 0.25,
+    "output": 2,
     "cache_read": 0.1
    }
   },
@@ -3965,7 +4002,7 @@
    "id": "nvidia/nemotron-3.5-lightning",
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "created": 1786452751,
-   "context_length": 262144,
+   "context_length": 1048576,
    "input_modalities": [
     "text"
    ],
@@ -4965,10 +5002,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 5,
-    "output": 30,
-    "cache_read": 0.5,
-    "cache_write": 6.25
+    "input": 5.5,
+    "output": 33,
+    "cache_read": 0.55,
+    "cache_write": 6.875
    }
   },
   {
@@ -6349,9 +6386,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.083,
-    "output": 0.122,
-    "cache_read": 0.075
+    "input": 0.085,
+    "output": 0.125,
+    "cache_read": 0.0765
    }
   },
   {
@@ -6706,6 +6743,24 @@
     "input": 0.06,
     "output": 0.36,
     "cache_read": 0.003
+   }
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen: Qwen4 35B A3B (TEE)",
+   "created": 1796350868,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.039,
+    "output": 0.29,
+    "cache_read": 0.002925
    }
   },
   {
@@ -7231,9 +7286,26 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.06,
-    "output": 0.24,
-    "cache_read": 0.012
+    "input": 0.02475,
+    "output": 0.099,
+    "cache_read": 0.01176
+   }
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini:tee",
+   "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+   "created": 1795227585,
+   "context_length": 262144,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.025,
+    "output": 0.1,
+    "cache_read": 0.0025
    }
   },
   {
@@ -7298,7 +7370,7 @@
     "text"
    ],
    "supports_tools": false,
-   "supports_structured": true,
+   "supports_structured": false,
    "pricing": {
     "input": 1,
     "output": 2.625,
@@ -7561,7 +7633,7 @@
     "audio"
    ],
    "supports_tools": true,
-   "supports_structured": true,
+   "supports_structured": false,
    "pricing": {
     "input": 0.5,
     "output": 1,
@@ -7769,6 +7841,22 @@
    }
   },
   {
+   "id": "z-ai/glm-5.1:tee",
+   "name": "Z.ai: GLM 5.1 (TEE)",
+   "created": 1775578025,
+   "context_length": 202752,
+   "input_modalities": [
+    "text"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.85,
+    "output": 2.75,
+    "cache_read": 0.085
+   }
+  },
+  {
    "id": "z-ai/glm-5.2",
    "name": "Z.ai: GLM 5.2",
    "created": 1781631930,
@@ -7782,6 +7870,22 @@
     "input": 0.007,
     "output": 5.8,
     "cache_read": 0.006
+   }
+  },
+  {
+   "id": "z-ai/glm-5.2:tee",
+   "name": "Z.ai: GLM 5.2 (TEE)",
+   "created": 1781631930,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.55,
+    "output": 1.75,
+    "cache_read": 0.055
    }
   },
   {
@@ -7813,8 +7917,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0356,
-    "output": 0.0815,
+    "input": 0.0399,
+    "output": 0.0784,
     "cache_read": 0.03
    }
   },
