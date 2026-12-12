@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-11T11:35:03.399Z",
+ "generated_at": "2026-12-12T08:13:35.012Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -689,7 +689,8 @@
    "input_modalities": [
     "file",
     "image",
-    "text"
+    "text",
+    "audio"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -701,7 +702,6 @@
    },
    "supported_parameters": [
     "include_reasoning",
-    "max_completion_tokens",
     "max_tokens",
     "reasoning",
     "reasoning_effort",
@@ -3671,8 +3671,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.80627,
-    "output": 1.5581,
+    "input": 0.89,
+    "output": 1.5069,
     "cache_read": 0.2
    },
    "supported_parameters": [
@@ -3766,9 +3766,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.12,
+    "input": 0.05,
     "output": 0.48,
-    "cache_read": 0.0024
+    "cache_read": 0.018
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3815,9 +3815,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.045,
-    "output": 0.25,
-    "cache_read": 0.0025
+    "input": 0.15,
+    "output": 0.6,
+    "cache_read": 0.003
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -5836,9 +5836,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 0.27,
-    "cache_read": 0.045
+    "input": 0.0675,
+    "output": 0.2025,
+    "cache_read": 0.03375
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6297,7 +6297,7 @@
    "id": "inclusionai/ling-3.2-flash",
    "name": "inclusionAI: Ling 3.2 Flash",
    "created": 1794591958,
-   "context_length": 1048576,
+   "context_length": 262144,
    "input_modalities": [
     "text",
     "image"
@@ -6313,7 +6313,6 @@
     "frequency_penalty",
     "include_reasoning",
     "logit_bias",
-    "logprobs",
     "max_tokens",
     "min_p",
     "presence_penalty",
@@ -6327,7 +6326,6 @@
     "tool_choice",
     "tools",
     "top_k",
-    "top_logprobs",
     "top_p"
    ]
   },
@@ -8249,9 +8247,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.95,
-    "output": 4,
-    "cache_read": 0.16
+    "input": 0.65,
+    "output": 3.41,
+    "cache_read": 0.15
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -8865,9 +8863,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.025,
-    "output": 0.1,
-    "cache_read": 0.005
+    "input": 0.05,
+    "output": 0.16,
+    "cache_read": 0.01
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -9431,7 +9429,6 @@
    "supported_parameters": [
     "include_reasoning",
     "max_completion_tokens",
-    "max_tokens",
     "reasoning",
     "reasoning_effort",
     "response_format",
@@ -9449,40 +9446,6 @@
      "minimal"
     ],
     "default_effort": "medium",
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/gpt-5-image",
-   "name": "OpenAI: GPT-5 Image",
-   "created": 1760447986,
-   "context_length": 400000,
-   "input_modalities": [
-    "image",
-    "text",
-    "file"
-   ],
-   "supports_tools": false,
-   "supports_structured": true,
-   "pricing": {
-    "input": 10,
-    "output": 10,
-    "cache_read": 1.25
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "logprobs",
-    "max_tokens",
-    "reasoning",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "temperature",
-    "top_logprobs",
-    "top_p",
-    "verbosity"
-   ],
-   "reasoning": {
     "mandatory": true
    }
   },
@@ -9501,52 +9464,11 @@
    "pricing": {
     "input": 0.25,
     "output": 2,
-    "cache_read": 0.025
+    "cache_read": 0.03
    },
    "supported_parameters": [
     "include_reasoning",
     "max_completion_tokens",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools",
-    "verbosity"
-   ],
-   "reasoning": {
-    "supported_efforts": [
-     "high",
-     "medium",
-     "low",
-     "minimal"
-    ],
-    "default_effort": "medium",
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/gpt-5-mini:batch",
-   "name": "OpenAI: GPT-5 Mini (batch)",
-   "created": 1754587407,
-   "context_length": 400000,
-   "input_modalities": [
-    "text",
-    "image",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.125,
-    "output": 1,
-    "cache_read": 0.0125
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
     "reasoning",
     "reasoning_effort",
     "response_format",
@@ -9582,164 +9504,11 @@
    "pricing": {
     "input": 0.05,
     "output": 0.4,
-    "cache_read": 0.005
+    "cache_read": 0.01
    },
    "supported_parameters": [
     "include_reasoning",
     "max_completion_tokens",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools",
-    "verbosity"
-   ],
-   "reasoning": {
-    "supported_efforts": [
-     "high",
-     "medium",
-     "low",
-     "minimal"
-    ],
-    "default_effort": "medium",
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/gpt-5-nano:batch",
-   "name": "OpenAI: GPT-5 Nano (batch)",
-   "created": 1754587402,
-   "context_length": 400000,
-   "input_modalities": [
-    "text",
-    "image",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.025,
-    "output": 0.2,
-    "cache_read": 0.0025
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools",
-    "verbosity"
-   ],
-   "reasoning": {
-    "supported_efforts": [
-     "high",
-     "medium",
-     "low",
-     "minimal"
-    ],
-    "default_effort": "medium",
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/gpt-5-pro",
-   "name": "OpenAI: GPT-5 Pro",
-   "created": 1759776663,
-   "context_length": 400000,
-   "input_modalities": [
-    "image",
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 15,
-    "output": 120
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools",
-    "verbosity"
-   ],
-   "reasoning": {
-    "supported_efforts": [
-     "high"
-    ],
-    "default_effort": "high",
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/gpt-5-pro:batch",
-   "name": "OpenAI: GPT-5 Pro (batch)",
-   "created": 1759776663,
-   "context_length": 400000,
-   "input_modalities": [
-    "image",
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 7.5,
-    "output": 60
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools",
-    "verbosity"
-   ],
-   "reasoning": {
-    "supported_efforts": [
-     "high"
-    ],
-    "default_effort": "high",
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/gpt-5:batch",
-   "name": "OpenAI: GPT-5 (batch)",
-   "created": 1754587413,
-   "context_length": 400000,
-   "input_modalities": [
-    "text",
-    "image",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.625,
-    "output": 5,
-    "cache_read": 0.0625
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
     "reasoning",
     "reasoning_effort",
     "response_format",
@@ -12477,6 +12246,92 @@
    }
   },
   {
+   "id": "openai/gpt-6.3-astra",
+   "name": "OpenAI: GPT-6.3 Astra",
+   "created": 1796996550,
+   "context_length": 1050000,
+   "input_modalities": [
+    "file",
+    "image",
+    "text",
+    "audio"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 8,
+    "output": 40,
+    "cache_read": 0.4,
+    "cache_write": 10
+   },
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+   ],
+   "reasoning": {
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium",
+    "mandatory": true
+   }
+  },
+  {
+   "id": "openai/gpt-6.3-astra:batch",
+   "name": "OpenAI: GPT-6.3 Astra (batch)",
+   "created": 1796996550,
+   "context_length": 1050000,
+   "input_modalities": [
+    "file",
+    "image",
+    "text",
+    "audio"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 4,
+    "output": 20,
+    "cache_read": 0.2,
+    "cache_write": 5
+   },
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+   ],
+   "reasoning": {
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium",
+    "mandatory": true
+   }
+  },
+  {
    "id": "openai/gpt-audio",
    "name": "OpenAI: GPT Audio",
    "created": 1768862569,
@@ -12776,97 +12631,6 @@
     "tools",
     "top_k",
     "top_p"
-   ],
-   "reasoning": {
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/o3",
-   "name": "OpenAI: o3",
-   "created": 1744823457,
-   "context_length": 200000,
-   "input_modalities": [
-    "image",
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 2,
-    "output": 8,
-    "cache_read": 0.5
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/o3-pro",
-   "name": "OpenAI: o3 Pro",
-   "created": 1749598352,
-   "context_length": 200000,
-   "input_modalities": [
-    "text",
-    "file",
-    "image"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 20,
-    "output": 80
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools"
-   ],
-   "reasoning": {
-    "mandatory": true
-   }
-  },
-  {
-   "id": "openai/o3:batch",
-   "name": "OpenAI: o3 (batch)",
-   "created": 1744823457,
-   "context_length": 200000,
-   "input_modalities": [
-    "image",
-    "text",
-    "file"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 1,
-    "output": 4
-   },
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "response_format",
-    "seed",
-    "structured_outputs",
-    "tool_choice",
-    "tools"
    ],
    "reasoning": {
     "mandatory": true
@@ -13982,7 +13746,7 @@
    "pricing": {
     "input": 0.085,
     "output": 0.125,
-    "cache_read": 0.076
+    "cache_read": 0.0765
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14200,9 +13964,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.113,
-    "output": 0.848,
-    "cache_read": 0.102
+    "input": 0.116,
+    "output": 0.869,
+    "cache_read": 0.104
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14496,9 +14260,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.06,
-    "output": 1.96,
-    "cache_read": 0.059
+    "input": 0.04,
+    "output": 1.35,
+    "cache_read": 0.018
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14596,7 +14360,7 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.034,
+    "input": 0.06,
     "output": 1.25,
     "cache_read": 0.01632
    },
@@ -14644,10 +14408,10 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.113,
-    "output": 0.382,
-    "cache_read": 0.014,
-    "cache_write": 0.177
+    "input": 0.15,
+    "output": 0.47,
+    "cache_read": 0.016,
+    "cache_write": 0.2
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14685,7 +14449,8 @@
    "pricing": {
     "input": 2,
     "output": 6,
-    "cache_read": 0.25
+    "cache_read": 0.25,
+    "cache_write": 2.5
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -15849,9 +15614,9 @@
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
-    "input": 1.25,
-    "output": 5.0625,
-    "cache_read": 0.2125
+    "input": 1.2,
+    "output": 5,
+    "cache_read": 0.27
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -15996,8 +15761,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 0.5,
+    "input": 0.3,
+    "output": 1,
     "cache_read": 0.03
    },
    "supported_parameters": [
@@ -17296,8 +17061,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.105,
-    "output": 0.34,
+    "input": 0.074,
+    "output": 0.24,
     "cache_read": 0.02
    },
    "supported_parameters": [
