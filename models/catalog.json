@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-13T02:00:50.259Z",
+ "generated_at": "2026-12-13T19:06:30.426Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -606,6 +606,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -644,9 +645,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.2403,
-    "output": 8.1523,
-    "cache_read": 0.2
+    "input": 0.253,
+    "output": 8.1,
+    "cache_read": 0.18
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -984,7 +985,7 @@
    "supports_structured": true,
    "pricing": {
     "input": 0.0356,
-    "output": 0.0784,
+    "output": 0.0815,
     "cache_read": 0.03
    },
    "supported_parameters": [
@@ -3766,9 +3767,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.05,
-    "output": 0.48,
-    "cache_read": 0.018
+    "input": 0.14,
+    "output": 0.42,
+    "cache_read": 0.0042
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -7491,9 +7492,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 0.6,
-    "cache_read": 0.015
+    "input": 0.075,
+    "output": 0.3,
+    "cache_read": 0.0075
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -7502,6 +7503,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -8339,6 +8341,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -13705,9 +13708,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.45,
-    "output": 3,
-    "cache_read": 0.22
+    "input": 0.6,
+    "output": 3.6,
+    "cache_read": 0.12
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13964,9 +13967,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.117,
-    "output": 0.878,
-    "cache_read": 0.105
+    "input": 0.12,
+    "output": 0.9,
+    "cache_read": 0.108
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14260,9 +14263,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.06,
-    "output": 1.96,
-    "cache_read": 0.059
+    "input": 0.04,
+    "output": 1.35,
+    "cache_read": 0.018
    },
    "supported_parameters": [
     "frequency_penalty",
