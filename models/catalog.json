@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T04:45:53.135Z",
+ "generated_at": "2026-12-16T19:55:45.936Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -654,6 +654,7 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
+    "max_completion_tokens",
     "max_tokens",
     "min_p",
     "parallel_tool_calls",
@@ -703,6 +704,7 @@
    },
    "supported_parameters": [
     "include_reasoning",
+    "max_completion_tokens",
     "max_tokens",
     "reasoning",
     "reasoning_effort",
@@ -3715,9 +3717,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.50038,
-    "output": 1.5804,
-    "cache_read": 0.23
+    "input": 0.74543,
+    "output": 1.5087,
+    "cache_read": 0.21
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6559,8 +6561,8 @@
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
-    "input": 4,
-    "output": 22
+    "input": 3.2,
+    "output": 17.6
    },
    "supported_parameters": []
   },
@@ -6985,8 +6987,8 @@
    }
   },
   {
-   "id": "meta/muse-ember-1.1:free",
-   "name": "Meta: Muse Ember 1.1 (free)",
+   "id": "meta/muse-ember-1.1",
+   "name": "Meta: Muse Ember 1.1",
    "created": 1796741635,
    "context_length": 1048576,
    "input_modalities": [
@@ -6999,8 +7001,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0,
-    "output": 0
+    "input": 0.07,
+    "output": 0.35,
+    "cache_read": 0.002
    },
    "supported_parameters": [
     "include_reasoning",
@@ -7627,9 +7630,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 0.6,
-    "cache_read": 0.015
+    "input": 0.075,
+    "output": 0.3,
+    "cache_read": 0.0075
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -8359,6 +8362,7 @@
    "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
+    "max_completion_tokens",
     "max_tokens",
     "reasoning",
     "response_format",
@@ -8393,6 +8397,7 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
+    "max_completion_tokens",
     "max_tokens",
     "min_p",
     "parallel_tool_calls",
@@ -8432,6 +8437,7 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
+    "max_completion_tokens",
     "max_tokens",
     "parallel_tool_calls",
     "presence_penalty",
@@ -8571,6 +8577,7 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
+    "max_completion_tokens",
     "max_tokens",
     "min_p",
     "parallel_tool_calls",
@@ -12404,6 +12411,7 @@
    },
    "supported_parameters": [
     "include_reasoning",
+    "max_completion_tokens",
     "max_tokens",
     "reasoning",
     "reasoning_effort",
@@ -12797,6 +12805,7 @@
     "logprobs",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "reasoning_effort",
@@ -13554,8 +13563,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 1.1
+    "input": 0.1,
+    "output": 1.1,
+    "cache_read": 0.07
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13589,9 +13599,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.2,
-    "output": 0.88,
-    "cache_read": 0.11
+    "input": 0.21,
+    "output": 1.9,
+    "cache_read": 0.1
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13804,9 +13814,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 1,
-    "cache_read": 0.05
+    "input": 0.065,
+    "output": 0.75,
+    "cache_read": 0.0325
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14101,9 +14111,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.117,
-    "output": 0.878,
-    "cache_read": 0.105
+    "input": 0.12,
+    "output": 0.9,
+    "cache_read": 0.108
    },
    "supported_parameters": [
     "frequency_penalty",
