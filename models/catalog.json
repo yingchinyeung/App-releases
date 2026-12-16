@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-15T07:41:13.324Z",
+ "generated_at": "2026-12-16T04:45:53.135Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -187,8 +187,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.018,
-    "output": 0.2,
+    "input": 0.15,
+    "output": 0.6,
     "cache_read": 0.003
    },
    "supported_parameters": [
@@ -275,9 +275,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.55,
-    "output": 2,
-    "cache_read": 0.3
+    "input": 0.66,
+    "output": 1.98,
+    "cache_read": 0.022
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -984,9 +984,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.042,
-    "output": 0.184,
-    "cache_read": 0.041
+    "input": 0.074,
+    "output": 0.24,
+    "cache_read": 0.02
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3299,8 +3299,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.32,
-    "output": 0.89
+    "input": 0.2574,
+    "output": 1.0287
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3715,9 +3715,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.888188,
-    "output": 1.5075,
-    "cache_read": 0.2
+    "input": 0.50038,
+    "output": 1.5804,
+    "cache_read": 0.23
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3762,9 +3762,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.55,
-    "output": 2,
-    "cache_read": 0.3
+    "input": 0.66,
+    "output": 1.98,
+    "cache_read": 0.022
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3859,9 +3859,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.036,
-    "output": 0.5,
-    "cache_read": 0.01
+    "input": 0.045,
+    "output": 0.25,
+    "cache_read": 0.0025
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3997,8 +3997,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.018,
-    "output": 0.2,
+    "input": 0.15,
+    "output": 0.6,
     "cache_read": 0.003
    },
    "supported_parameters": [
@@ -5973,9 +5973,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.09,
-    "output": 0.27,
-    "cache_read": 0.045
+    "input": 0.0765,
+    "output": 0.2295,
+    "cache_read": 0.03825
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6216,6 +6216,29 @@
    ]
   },
   {
+   "id": "google/lyria-4",
+   "name": "Google: Lyria 4",
+   "created": 1797376078,
+   "context_length": 1048576,
+   "input_modalities": [
+    "text",
+    "audio"
+   ],
+   "supports_tools": false,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0,
+    "output": 0
+   },
+   "supported_parameters": [
+    "max_tokens",
+    "response_format",
+    "seed",
+    "temperature",
+    "top_p"
+   ]
+  },
+  {
    "id": "gryphe/mythomax-l2-13b",
    "name": "MythoMax 13B",
    "created": 1688256000,
@@ -6307,13 +6330,10 @@
    "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
-    "logit_bias",
     "logprobs",
     "max_tokens",
-    "min_p",
     "presence_penalty",
     "reasoning",
-    "repetition_penalty",
     "response_format",
     "seed",
     "stop",
@@ -6323,43 +6343,6 @@
     "tools",
     "top_k",
     "top_logprobs",
-    "top_p"
-   ]
-  },
-  {
-   "id": "inclusionai/ling-3.0-flash-vl",
-   "name": "inclusionAI: Ling 3.0 Flash VL",
-   "created": 1789056114,
-   "context_length": 131072,
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.06,
-    "output": 0.18,
-    "cache_read": 0.012
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "logit_bias",
-    "max_tokens",
-    "min_p",
-    "presence_penalty",
-    "reasoning",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_k",
     "top_p"
    ]
   },
@@ -6374,9 +6357,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.3,
-    "output": 0.9,
-    "cache_read": 0.06
+    "input": 0.075,
+    "output": 0.225,
+    "cache_read": 0.015
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6563,6 +6546,23 @@
     "top_k",
     "top_p"
    ]
+  },
+  {
+   "id": "juice/juice-1",
+   "name": "MagicPath: Juice 1",
+   "created": 1797368414,
+   "context_length": 32000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "supports_tools": false,
+   "supports_structured": false,
+   "pricing": {
+    "input": 4,
+    "output": 22
+   },
+   "supported_parameters": []
   },
   {
    "id": "kt/midm-k-3.0-pro",
@@ -6954,8 +6954,7 @@
    "pricing": {
     "input": 0.1,
     "output": 0.5,
-    "cache_read": 0.004,
-    "cache_write": 0.125
+    "cache_read": 0.004
    },
    "supported_parameters": [
     "include_reasoning",
@@ -8922,9 +8921,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.3,
-    "output": 1.2,
-    "cache_read": 0.06
+    "input": 0.5,
+    "output": 2.2,
+    "cache_read": 0.1
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13805,7 +13804,7 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.14,
+    "input": 0.15,
     "output": 1,
     "cache_read": 0.05
    },
@@ -13883,9 +13882,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.08,
-    "output": 0.117,
-    "cache_read": 0.072
+    "input": 0.085,
+    "output": 0.125,
+    "cache_read": 0.0765
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14569,6 +14568,42 @@
     "tools",
     "top_k",
     "top_logprobs",
+    "top_p"
+   ]
+  },
+  {
+   "id": "qwen/qwen3.8-flash-next",
+   "name": "Qwen: Qwen3.8 Flash Next",
+   "created": 1797366751,
+   "context_length": 262144,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "supports_tools": true,
+   "supports_structured": true,
+   "pricing": {
+    "input": 0.15,
+    "output": 0.5,
+    "cache_read": 0.03
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
     "top_p"
    ]
   },
@@ -15380,6 +15415,25 @@
    ]
   },
   {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)",
+   "created": 1797356898,
+   "context_length": 100000,
+   "input_modalities": [
+    "text"
+   ],
+   "supports_tools": true,
+   "supports_structured": false,
+   "pricing": {
+    "input": 0,
+    "output": 0
+   },
+   "supported_parameters": [
+    "tool_choice",
+    "tools"
+   ]
+  },
+  {
    "id": "scaledown/toolcall:free",
    "name": "ScaleDown: Toolcall (free)",
    "created": 1796133865,
@@ -15899,8 +15953,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.3,
-    "output": 1,
+    "input": 0.15,
+    "output": 0.5,
     "cache_read": 0.03
    },
    "supported_parameters": [
@@ -16077,9 +16131,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.01,
-    "output": 0.04,
-    "cache_read": 0.001
+    "input": 0.03,
+    "output": 0.12,
+    "cache_read": 0.003
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -16903,9 +16957,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.6,
-    "output": 2.2,
-    "cache_read": 0.11
+    "input": 0.4,
+    "output": 1.75,
+    "cache_read": 0.08
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -17036,9 +17090,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 1.4,
-    "output": 4.4,
-    "cache_read": 0.26
+    "input": 0.9394,
+    "output": 2.9524,
+    "cache_read": 0.17446
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -17203,9 +17257,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.042,
-    "output": 0.184,
-    "cache_read": 0.041
+    "input": 0.074,
+    "output": 0.24,
+    "cache_read": 0.02
    },
    "supported_parameters": [
     "frequency_penalty",
