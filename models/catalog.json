@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T14:43:22.146Z",
+ "generated_at": "2026-12-17T15:22:10.009Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -3717,8 +3717,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.888188,
-    "output": 1.5082,
+    "input": 0.86711,
+    "output": 1.5228,
     "cache_read": 0.2
    },
    "supported_parameters": [
@@ -7629,9 +7629,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 0.6,
-    "cache_read": 0.015
+    "input": 0.075,
+    "output": 0.3,
+    "cache_read": 0.0075
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13891,9 +13891,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.076,
-    "output": 0.112,
-    "cache_read": 0.069
+    "input": 0.085,
+    "output": 0.125,
+    "cache_read": 0.0765
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14406,9 +14406,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.04,
-    "output": 1.35,
-    "cache_read": 0.018
+    "input": 0.45,
+    "output": 3,
+    "cache_read": 0.1
    },
    "supported_parameters": [
     "frequency_penalty",
