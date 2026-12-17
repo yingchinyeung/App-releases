@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T13:42:33.596Z",
+ "generated_at": "2026-12-17T14:43:22.146Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -986,9 +986,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.074,
-    "output": 0.24,
-    "cache_read": 0.02
+    "input": 0.042,
+    "output": 0.184,
+    "cache_read": 0.041
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14914,9 +14914,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.15,
-    "output": 1.875,
-    "cache_read": 0.0375
+    "input": 0.2,
+    "output": 2.5,
+    "cache_read": 0.05
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -17219,9 +17219,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.074,
-    "output": 0.24,
-    "cache_read": 0.02
+    "input": 0.042,
+    "output": 0.184,
+    "cache_read": 0.041
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -17895,20 +17895,26 @@
    "url": "https://github.com/features/copilot/plans"
   },
   {
-   "id": "claude-max-5x",
-   "name": "Claude Max (5x)",
+   "id": "claude-max",
+   "name": "Claude Max",
    "usd_month": 100,
    "url": "https://claude.com/pricing"
   },
   {
-   "id": "claude-max-20x",
-   "name": "Claude Max (20x)",
+   "id": "chatgpt-pro-100",
+   "name": "ChatGPT Pro 100",
+   "usd_month": 100,
+   "url": "https://chatgpt.com/pricing"
+  },
+  {
+   "id": "claude-ultra",
+   "name": "Claude Ultra",
    "usd_month": 200,
    "url": "https://claude.com/pricing"
   },
   {
-   "id": "chatgpt-pro",
-   "name": "ChatGPT Pro",
+   "id": "chatgpt-pro-200",
+   "name": "ChatGPT Pro 200",
    "usd_month": 200,
    "url": "https://chatgpt.com/pricing"
   },
@@ -17917,6 +17923,12 @@
    "name": "Google AI Ultra",
    "usd_month": 199.99,
    "url": "https://gemini.google/subscriptions/"
+  },
+  {
+   "id": "chatgpt-pro-500",
+   "name": "ChatGPT Pro 500",
+   "usd_month": 500,
+   "url": "https://chatgpt.com/pricing"
   }
  ]
 }
