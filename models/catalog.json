@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T02:26:28.244Z",
+ "generated_at": "2026-12-17T08:05:04.175Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -645,9 +645,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.21,
+    "input": 0.207,
     "output": 8.1,
-    "cache_read": 0.18
+    "cache_read": 0.178
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -3717,9 +3717,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.610136,
-    "output": 1.5239,
-    "cache_read": 0.22
+    "input": 0.888188,
+    "output": 1.5082,
+    "cache_read": 0.2
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -5974,9 +5974,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0765,
-    "output": 0.2295,
-    "cache_read": 0.03825
+    "input": 0.09,
+    "output": 0.27,
+    "cache_read": 0.045
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -8567,9 +8567,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.21,
+    "input": 0.207,
     "output": 8.1,
-    "cache_read": 0.18
+    "cache_read": 0.178
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -8927,9 +8927,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.5,
-    "output": 2.2,
-    "cache_read": 0.1
+    "input": 0.3,
+    "output": 1.2,
+    "cache_read": 0.06
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13891,9 +13891,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.074,
-    "output": 0.108,
-    "cache_read": 0.066
+    "input": 0.085,
+    "output": 0.125,
+    "cache_read": 0.0765
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14110,9 +14110,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.117,
-    "output": 0.878,
-    "cache_read": 0.105
+    "input": 0.12,
+    "output": 0.9,
+    "cache_read": 0.108
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14564,10 +14564,8 @@
     "include_reasoning",
     "logprobs",
     "max_tokens",
-    "min_p",
     "presence_penalty",
     "reasoning",
-    "repetition_penalty",
     "response_format",
     "seed",
     "stop",
@@ -14577,42 +14575,6 @@
     "tools",
     "top_k",
     "top_logprobs",
-    "top_p"
-   ]
-  },
-  {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen: Qwen3.8 Flash Next",
-   "created": 1797366751,
-   "context_length": 262144,
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "supports_tools": true,
-   "supports_structured": true,
-   "pricing": {
-    "input": 0.15,
-    "output": 0.5,
-    "cache_read": 0.03
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "max_tokens",
-    "min_p",
-    "presence_penalty",
-    "reasoning",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_k",
     "top_p"
    ]
   },
@@ -14810,9 +14772,8 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.024,
-    "output": 0.144,
-    "cache_read": 0.0012
+    "input": 0.02,
+    "output": 0.15
    },
    "supported_parameters": [
     "frequency_penalty",
