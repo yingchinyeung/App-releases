@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T19:10:18.008Z",
+ "generated_at": "2026-12-17T20:34:19.382Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -14503,9 +14503,9 @@
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.04,
-    "output": 1.35,
-    "cache_read": 0.018
+    "input": 0.45,
+    "output": 3,
+    "cache_read": 0.1
    },
    "supported_parameters": [
     "frequency_penalty",
