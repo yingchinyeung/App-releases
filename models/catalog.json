@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T01:29:29.878Z",
+ "generated_at": "2026-12-18T07:50:41.090Z",
  "source": "OpenRouter public model list, plus catalog/extra-models.json",
  "models": [
   {
@@ -12,6 +12,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -56,6 +59,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -98,6 +104,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -142,6 +151,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -183,6 +195,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -235,6 +250,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -270,6 +288,9 @@
    "created": 1789399174,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -317,6 +338,9 @@
    "created": 1785606009,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -371,6 +395,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -414,6 +441,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -460,6 +490,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -504,6 +537,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -550,6 +586,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -591,6 +630,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -641,6 +683,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -694,6 +739,9 @@
     "text",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -735,6 +783,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -780,6 +831,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -819,6 +873,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -864,6 +921,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -905,6 +965,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -937,6 +1000,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -982,6 +1048,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -1033,6 +1102,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1082,6 +1154,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1130,6 +1205,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1173,6 +1251,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1200,6 +1281,9 @@
    "created": 1783443095,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -1231,6 +1315,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1258,6 +1345,9 @@
    "created": 1790170961,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -1296,6 +1386,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1332,6 +1425,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -1352,12 +1448,15 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 1,
-    "output": 3,
-    "cache_read": 0.03
+    "input": 0.78,
+    "output": 2.34,
+    "cache_read": 0.02574
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -1393,12 +1492,15 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.6375,
-    "output": 1.9875,
-    "cache_read": 0.021356
+    "input": 0.85,
+    "output": 2.65,
+    "cache_read": 0.028475
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -1434,6 +1536,9 @@
     "video",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -1461,6 +1566,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -1482,6 +1590,9 @@
    "created": 1733437237,
    "context_length": 128000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -1508,6 +1619,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -1532,6 +1646,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -1576,6 +1693,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1617,6 +1737,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -1661,6 +1784,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1702,6 +1828,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -1746,6 +1875,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1788,6 +1920,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1821,6 +1956,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1852,6 +1990,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -1896,6 +2037,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -1937,6 +2081,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -1981,6 +2128,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2024,6 +2174,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2066,6 +2219,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -2097,6 +2253,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2126,6 +2285,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -2161,6 +2323,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2191,6 +2356,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2237,6 +2405,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2279,6 +2450,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2323,6 +2497,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2364,6 +2541,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2408,6 +2588,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2449,6 +2632,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2493,6 +2679,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2534,6 +2723,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2578,6 +2770,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2620,6 +2815,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2651,6 +2849,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2697,6 +2898,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2739,6 +2943,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2783,6 +2990,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2824,6 +3034,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -2868,6 +3081,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2908,6 +3124,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -2943,6 +3162,9 @@
    "created": 1794331260,
    "context_length": 1024000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -2984,6 +3206,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3013,6 +3238,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -3055,6 +3283,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3095,6 +3326,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -3126,6 +3360,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -3149,6 +3386,9 @@
    "created": 1741894342,
    "context_length": 256000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3180,6 +3420,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -3213,6 +3456,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3240,6 +3486,9 @@
    "created": 1724976000,
    "context_length": 128000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3271,6 +3520,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3298,6 +3550,9 @@
    "created": 1735241320,
    "context_length": 163840,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3332,6 +3587,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3361,6 +3619,9 @@
    "created": 1755779628,
    "context_length": 163840,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3396,6 +3657,9 @@
    "created": 1748455170,
    "context_length": 163840,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3438,6 +3702,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3464,6 +3731,9 @@
    "created": 1764594642,
    "context_length": 163840,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3501,6 +3771,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3527,6 +3800,9 @@
    "created": 1777000666,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3577,6 +3853,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3625,6 +3904,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3671,6 +3953,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3714,6 +3999,9 @@
    "created": 1777000679,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3761,6 +4049,9 @@
    "created": 1786549364,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -3811,6 +4102,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3859,6 +4153,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -3911,6 +4208,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3960,6 +4260,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -3997,6 +4300,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4049,6 +4355,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -4090,6 +4399,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4127,6 +4439,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4177,6 +4492,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4213,6 +4531,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4260,6 +4581,10 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -4290,6 +4615,9 @@
     "file",
     "audio",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4323,6 +4651,9 @@
     "image",
     "text",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4361,6 +4692,9 @@
     "file",
     "audio",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4407,6 +4741,9 @@
     "audio",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4447,6 +4784,10 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4478,6 +4819,10 @@
    "created": 1763653797,
    "context_length": 65536,
    "input_modalities": [
+    "image",
+    "text"
+   ],
+   "output_modalities": [
     "image",
     "text"
    ],
@@ -4514,6 +4859,10 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -4546,6 +4895,10 @@
    "created": 1772119558,
    "context_length": 65536,
    "input_modalities": [
+    "image",
+    "text"
+   ],
+   "output_modalities": [
     "image",
     "text"
    ],
@@ -4587,6 +4940,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4630,6 +4986,10 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -4661,6 +5021,10 @@
    "created": 1782837225,
    "context_length": 65536,
    "input_modalities": [
+    "image",
+    "text"
+   ],
+   "output_modalities": [
     "image",
     "text"
    ],
@@ -4701,6 +5065,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4747,6 +5114,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4790,6 +5160,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4835,6 +5208,9 @@
     "video",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4878,6 +5254,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -4919,6 +5298,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -4965,6 +5347,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5010,6 +5395,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5051,6 +5439,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5095,6 +5486,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5142,6 +5536,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5185,6 +5582,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5231,6 +5631,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5273,6 +5676,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5318,6 +5724,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5359,6 +5768,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5404,6 +5816,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5447,6 +5862,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5492,6 +5910,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5535,6 +5956,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5581,6 +6005,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5625,6 +6052,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5671,6 +6101,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5713,6 +6146,10 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -5747,6 +6184,10 @@
    "created": 1791300825,
    "context_length": 65536,
    "input_modalities": [
+    "image",
+    "text"
+   ],
+   "output_modalities": [
     "image",
     "text"
    ],
@@ -5788,6 +6229,10 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -5824,6 +6269,10 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text",
+    "video"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -5858,6 +6307,10 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text",
+    "video"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -5890,6 +6343,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -5917,6 +6373,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5950,6 +6409,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -5986,6 +6448,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -6020,12 +6485,15 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0765,
-    "output": 0.2295,
-    "cache_read": 0.03825
+    "input": 0.032878,
+    "output": 0.120553,
+    "cache_read": 0.009225
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6060,6 +6528,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6088,12 +6559,15 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.032,
-    "output": 0.117,
-    "cache_read": 0.00864
+    "input": 0.04,
+    "output": 0.146,
+    "cache_read": 0.0108
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6124,6 +6598,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -6164,6 +6641,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6192,12 +6672,15 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.096,
-    "output": 0.296,
-    "cache_read": 0.05664
+    "input": 0.12,
+    "output": 0.37,
+    "cache_read": 0.0708
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -6228,6 +6711,10 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text",
+    "audio"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -6250,6 +6737,10 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text",
+    "audio"
    ],
    "supports_tools": false,
    "supports_structured": true,
@@ -6274,6 +6765,10 @@
     "text",
     "audio"
    ],
+   "output_modalities": [
+    "text",
+    "audio"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -6294,6 +6789,9 @@
    "created": 1688256000,
    "context_length": 4096,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -6324,6 +6822,9 @@
    "created": 1788206780,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6370,6 +6871,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6402,6 +6906,9 @@
    "created": 1790950024,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6439,6 +6946,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -6471,6 +6981,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -6508,6 +7021,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6544,6 +7060,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -6573,6 +7092,9 @@
    "created": 1789176949,
    "context_length": 128000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -6607,6 +7129,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -6621,6 +7146,9 @@
    "created": 1793897701,
    "context_length": 261795,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6654,6 +7182,9 @@
    "created": 1791912025,
    "context_length": 128000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6696,6 +7227,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6734,6 +7268,9 @@
    "created": 1794009477,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6775,6 +7312,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -6797,6 +7337,9 @@
    "created": 1721692800,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6834,6 +7377,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -6847,6 +7393,7 @@
     "max_tokens",
     "presence_penalty",
     "repetition_penalty",
+    "response_format",
     "seed",
     "stop",
     "structured_outputs",
@@ -6862,6 +7409,9 @@
    "created": 1733506137,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -6900,6 +7450,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6935,6 +7488,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -6968,6 +7524,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -6999,6 +7558,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7047,6 +7609,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7090,6 +7655,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7140,6 +7708,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7189,6 +7760,9 @@
     "video",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7233,6 +7807,9 @@
     "video",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7276,6 +7853,9 @@
     "image",
     "video",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7323,6 +7903,9 @@
     "video",
     "file",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7376,6 +7959,9 @@
     "file",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7419,6 +8005,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -7448,6 +8037,9 @@
    "created": 1770908502,
    "context_length": 65536,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -7482,6 +8074,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -7512,6 +8107,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7552,6 +8150,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7587,6 +8188,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7640,6 +8244,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7688,6 +8295,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7719,6 +8329,9 @@
    "input_modalities": [
     "text",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7752,6 +8365,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7781,6 +8397,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7812,6 +8431,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7841,6 +8463,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -7872,12 +8497,15 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.105,
-    "output": 0.3,
-    "cache_read": 0.0125
+    "input": 0.084,
+    "output": 0.24,
+    "cache_read": 0.01
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -7915,12 +8543,15 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0525,
-    "output": 0.15,
-    "cache_read": 0.00625
+    "input": 0.042,
+    "output": 0.12,
+    "cache_read": 0.005
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -7959,6 +8590,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -7991,6 +8625,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8020,6 +8657,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8064,6 +8704,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8104,6 +8747,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8142,6 +8788,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8176,6 +8825,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -8206,6 +8858,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8247,6 +8902,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8287,6 +8945,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8319,6 +8980,9 @@
    "context_length": 131072,
    "input_modalities": [
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -8356,6 +9020,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -8379,6 +9046,9 @@
     "text",
     "audio",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8409,6 +9079,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8442,6 +9115,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8482,6 +9158,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8525,6 +9204,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8576,6 +9258,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8622,6 +9307,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -8674,6 +9362,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -8719,6 +9410,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -8741,6 +9435,9 @@
    "created": 1751910858,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -8767,6 +9464,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -8789,6 +9489,9 @@
    "created": 1793655334,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -8824,6 +9527,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -8856,6 +9562,9 @@
    "created": 1765731275,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -8895,6 +9604,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -8918,6 +9630,9 @@
    "created": 1773245239,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -8961,6 +9676,9 @@
    "created": 1780551208,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -9009,6 +9727,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -9041,6 +9762,9 @@
    "created": 1786452751,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -9080,6 +9804,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -9106,6 +9833,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9146,6 +9876,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9175,6 +9908,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9203,6 +9939,9 @@
     "image",
     "text",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9234,6 +9973,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9261,6 +10003,9 @@
     "image",
     "text",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9290,6 +10035,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9316,6 +10064,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9354,6 +10105,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9388,6 +10142,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9426,6 +10183,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9461,6 +10221,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9499,6 +10262,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9535,6 +10301,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9570,6 +10339,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9604,6 +10376,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9646,6 +10421,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9685,6 +10463,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -9727,6 +10508,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9766,6 +10550,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9804,6 +10591,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9841,6 +10631,9 @@
    "context_length": 400000,
    "input_modalities": [
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -9882,6 +10675,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9919,6 +10715,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -9962,6 +10761,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -9987,6 +10789,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -10028,6 +10833,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10066,6 +10874,9 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10102,6 +10913,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10144,6 +10958,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10184,6 +11001,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -10226,6 +11046,10 @@
     "text",
     "file"
    ],
+   "output_modalities": [
+    "image",
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -10264,6 +11088,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10307,6 +11134,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10345,6 +11175,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10388,6 +11221,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10428,6 +11264,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10467,6 +11306,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10504,6 +11346,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -10543,6 +11388,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10586,6 +11434,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10624,6 +11475,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10660,6 +11514,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10701,6 +11558,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10741,6 +11601,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10786,6 +11649,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10827,6 +11693,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10871,6 +11740,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10911,6 +11783,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -10956,6 +11831,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -10997,6 +11875,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11041,6 +11922,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11081,6 +11965,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11126,6 +12013,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11167,6 +12057,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11211,6 +12104,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11251,6 +12147,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11296,6 +12195,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11337,6 +12239,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11381,6 +12286,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11421,6 +12329,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11466,6 +12377,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11507,6 +12421,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11551,6 +12468,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11591,6 +12511,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11636,6 +12559,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11677,6 +12603,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11721,6 +12650,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11761,6 +12693,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11806,6 +12741,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11847,6 +12785,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11891,6 +12832,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -11931,6 +12875,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -11976,6 +12923,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12017,6 +12967,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12061,6 +13014,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12101,6 +13057,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12146,6 +13105,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12187,6 +13149,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12231,6 +13196,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12271,6 +13239,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12316,6 +13287,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12359,6 +13333,9 @@
     "image",
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12399,6 +13376,9 @@
    "input_modalities": [
     "file",
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12444,6 +13424,9 @@
     "text",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12488,6 +13471,9 @@
     "text",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12529,6 +13515,10 @@
     "text",
     "audio"
    ],
+   "output_modalities": [
+    "text",
+    "audio"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12559,6 +13549,10 @@
    "created": 1768859419,
    "context_length": 128000,
    "input_modalities": [
+    "text",
+    "audio"
+   ],
+   "output_modalities": [
     "text",
     "audio"
    ],
@@ -12596,6 +13590,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12618,6 +13615,9 @@
    "created": 1754414231,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12667,6 +13667,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12709,6 +13712,9 @@
    "created": 1754414229,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -12758,6 +13764,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12802,6 +13811,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -12835,6 +13847,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -12889,6 +13904,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -12917,6 +13935,9 @@
     "image",
     "video",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -12958,6 +13979,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -12980,6 +14004,9 @@
    "created": 1741311246,
    "context_length": 128000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -13012,6 +14039,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -13036,6 +14066,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": false,
    "supports_structured": true,
@@ -13068,6 +14101,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -13097,6 +14133,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -13143,6 +14182,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13178,6 +14220,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13210,6 +14255,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -13237,6 +14285,9 @@
    "created": 1738409840,
    "context_length": 1000000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13273,6 +14324,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -13303,6 +14357,9 @@
    "created": 1745876478,
    "context_length": 40960,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13341,6 +14398,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13373,6 +14433,9 @@
    "created": 1745878604,
    "context_length": 40960,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13409,6 +14472,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13439,6 +14505,9 @@
    "created": 1745875945,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13479,6 +14548,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13512,6 +14584,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13537,6 +14612,9 @@
    "created": 1758115536,
    "context_length": 1000000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13571,6 +14649,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13603,6 +14684,9 @@
    "created": 1757612213,
    "context_length": 262144,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13641,6 +14725,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13677,6 +14764,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13708,6 +14798,9 @@
    "context_length": 262144,
    "input_modalities": [
     "image",
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -13746,6 +14839,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13780,6 +14876,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -13819,12 +14918,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.18,
-    "output": 1.5,
-    "cache_read": 0.045
+    "input": 0.225,
+    "output": 1.88,
+    "cache_read": 0.05625
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13855,6 +14957,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -13895,6 +15000,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -13934,12 +15042,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.076,
-    "output": 0.112,
-    "cache_read": 0.068
+    "input": 0.085,
+    "output": 0.125,
+    "cache_read": 0.0765
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -13974,6 +15085,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14006,6 +15120,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14042,6 +15159,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14077,6 +15197,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14116,12 +15239,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.249,
-    "output": 2.43,
-    "cache_read": 0.09462
+    "input": 0.31,
+    "output": 3.04,
+    "cache_read": 0.1178
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14153,12 +15279,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.117,
-    "output": 0.878,
-    "cache_read": 0.105
+    "input": 0.12,
+    "output": 0.9,
+    "cache_read": 0.108
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14192,6 +15321,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14229,6 +15361,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14265,6 +15400,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14294,6 +15432,9 @@
    "created": 1779376861,
    "context_length": 1000000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -14332,6 +15473,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14368,6 +15512,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14399,6 +15546,9 @@
    "created": 1786551702,
    "context_length": 1000000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -14449,12 +15599,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.45,
-    "output": 3,
-    "cache_read": 0.1
+    "input": 0.04,
+    "output": 1.35,
+    "cache_read": 0.018
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14500,6 +15653,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14549,12 +15705,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.06,
-    "output": 1.25,
-    "cache_read": 0.01632
+    "input": 0.075,
+    "output": 1.56,
+    "cache_read": 0.0204
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14597,6 +15756,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14633,6 +15795,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14683,6 +15848,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14729,6 +15897,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14779,6 +15950,9 @@
     "audio",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -14815,11 +15989,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.02,
-    "output": 0.15
+    "input": 0.06,
+    "output": 0.36,
+    "cache_read": 0.003
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14864,12 +16042,15 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.029,
-    "output": 0.175,
-    "cache_read": 0.00145
+    "input": 0.036,
+    "output": 0.22,
+    "cache_read": 0.0018
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -14910,6 +16091,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -14957,6 +16141,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15002,6 +16189,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15031,6 +16221,9 @@
    "created": 1792160499,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -15084,6 +16277,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15112,6 +16308,9 @@
    "created": 1741812813,
    "context_length": 65536,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -15147,6 +16346,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -15165,6 +16367,9 @@
    "created": 1765213560,
    "context_length": 256000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -15190,6 +16395,9 @@
    "created": 1793818990,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -15228,6 +16436,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15262,6 +16473,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -15299,6 +16513,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15335,6 +16552,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15365,6 +16585,9 @@
    "created": 1723507200,
    "context_length": 8192,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -15400,6 +16623,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -15420,6 +16646,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -15436,6 +16665,9 @@
    "created": 1797356898,
    "context_length": 100000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -15455,6 +16687,9 @@
    "created": 1796133865,
    "context_length": 1000000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -15477,6 +16712,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -15520,6 +16758,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -15569,6 +16810,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -15588,6 +16832,9 @@
    "created": 1787231561,
    "context_length": 8192,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -15613,6 +16860,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -15636,6 +16886,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -15685,6 +16938,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -15723,6 +16979,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -15753,6 +17012,9 @@
    "created": 1741636566,
    "context_length": 32768,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": false,
@@ -15787,6 +17049,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -15818,6 +17083,9 @@
     "text",
     "image",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": false,
@@ -15858,12 +17126,15 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.06,
-    "output": 0.24,
-    "cache_read": 0.012
+    "input": 0.02475,
+    "output": 0.099,
+    "cache_read": 0.01176
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -15910,12 +17181,15 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
-    "input": 0.0241,
-    "output": 0.0965,
-    "cache_read": 0.011399
+    "input": 0.06,
+    "output": 0.24,
+    "cache_read": 0.02838
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -15957,6 +17231,9 @@
    "input_modalities": [
     "text",
     "image"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -16009,6 +17286,9 @@
     "image",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -16057,6 +17337,9 @@
     "image",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -16102,6 +17385,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": true,
    "pricing": {
@@ -16135,6 +17421,9 @@
    "created": 1795562304,
    "context_length": 524288,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -16180,6 +17469,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16221,6 +17513,9 @@
    "created": 1786371636,
    "context_length": 524288,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -16270,6 +17565,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": false,
    "supports_structured": false,
    "pricing": {
@@ -16293,6 +17591,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -16325,6 +17626,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": false,
    "supports_structured": true,
@@ -16366,6 +17670,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -16409,6 +17716,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16451,6 +17761,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16492,6 +17805,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -16538,6 +17854,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16580,6 +17899,9 @@
     "text",
     "image",
     "file"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -16626,6 +17948,9 @@
     "image",
     "file"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16670,6 +17995,9 @@
     "video",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16711,6 +18039,9 @@
     "video",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16747,6 +18078,9 @@
     "image",
     "video",
     "audio"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -16788,6 +18122,9 @@
     "video",
     "audio"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16818,6 +18155,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16844,6 +18184,9 @@
    "created": 1753471258,
    "context_length": 131072,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -16874,6 +18217,9 @@
     "text",
     "image"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -16900,6 +18246,9 @@
    "created": 1759235576,
    "context_length": 202752,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -16939,6 +18288,9 @@
     "text",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": false,
    "pricing": {
@@ -16963,6 +18315,9 @@
    "created": 1766378014,
    "context_length": 202752,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17001,6 +18356,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17035,6 +18393,9 @@
    "created": 1770829182,
    "context_length": 204800,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17072,6 +18433,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17097,6 +18461,9 @@
    "created": 1775578025,
    "context_length": 204800,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17134,6 +18501,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17167,6 +18537,9 @@
    "created": 1781631930,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17213,6 +18586,9 @@
    "created": 1787086655,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17266,6 +18642,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17316,6 +18695,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17364,6 +18746,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -17414,6 +18799,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17454,6 +18842,9 @@
     "image",
     "video"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17490,6 +18881,9 @@
    "created": 1790199651,
    "context_length": 1000000,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17533,6 +18927,9 @@
    "created": 1787086655,
    "context_length": 1048576,
    "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
     "text"
    ],
    "supports_tools": true,
@@ -17583,6 +18980,9 @@
    "input_modalities": [
     "text"
    ],
+   "output_modalities": [
+    "text"
+   ],
    "supports_tools": true,
    "supports_structured": true,
    "pricing": {
@@ -17627,6 +19027,9 @@
     "text",
     "image",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
@@ -17677,6 +19080,9 @@
     "image",
     "text",
     "video"
+   ],
+   "output_modalities": [
+    "text"
    ],
    "supports_tools": true,
    "supports_structured": true,
